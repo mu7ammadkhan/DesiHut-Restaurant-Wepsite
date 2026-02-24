@@ -1,0 +1,152 @@
+/* navbar */
+.logo- {
+  height: 4rem;
+  background-size: cover;
+  font-weight: 900;
+}
+
+.nv-li {
+  width: max-content;
+  position: relative;
+}
+
+.nv-li::after {
+  content: "";
+  position: absolute;
+  height: 1.7px;
+  width: 100%;
+  background-color: rgb(191, 139, 19);
+  transition: 0.28s;
+  transition-timing-function: ease-in-out;
+  transform: scale(0);
+}
+
+.nv-li:hover::after {
+  transform: scale(1);
+}
+
+.wrapper {
+  display: inline-flex;
+  width: 100%;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 10px rgba(191, 139, 19, 0.7);
+  cursor: pointer;
+}
+
+.wrapper .tooltip {
+  position: absolute;
+}
+
+.facebook:hover {
+  background: #1877f2;
+  color: #fff;
+}
+
+.instagram:hover {
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  color: #ffffff;
+}
+
+/* about section */
+
+.abt-section,.reservation-sec {
+  background-color: rgba(191, 139, 19, 0.05);
+}
+
+.abt-img {
+  height: 42rem !important;
+  box-shadow: 65px 50px 50px rgba(191, 139, 19, 0.3);
+  border-radius: 10px;
+}
+
+.abt-content h1{
+  font-family: "Oleo Script", system-ui;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.abt-content p {
+  font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+.hrs {
+  color: rgba(194, 145, 22, 0.8);
+}
+
+/* cards image section */
+
+.cards-sec {
+  background-color: rgba(191, 139, 19, 0.05);
+}
+
+.cards-sec-img {
+  box-shadow: 1px 10px 60px rgba(191, 139, 19, 0.3);
+}
+
+.cards-sec h1,p {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+/* scrolling effect  */
+.animated {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.7s linear;
+}
+
+.animated.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* effect end */
+
+/* From Uiverse.io by adamgiebl */ 
+.btn {
+  height: max-content;
+  background: transparent !important;
+  width: 200px;
+  color: rgba(194, 145, 22) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  transition: ease-out 0.4s;
+  border: 2px solid rgb(205, 150, 9) !important;
+  border-radius: 50px !important;
+  box-shadow: inset 0 0 0 0 rgb(205, 150, 9);
+}
+
+.btn:hover {
+  color: rgb(247, 244, 244) !important;
+  box-shadow: inset 0 -100px 0 0 rgb(205, 150, 9);
+}
+
+/* Image section */
+.cont-img-sec img{
+  box-shadow: 6px 5px 20px rgba(191, 139, 19, 0.7);
+}
+
+
+/* rservation section */
+
+.reservation-sec h1 {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+
+
